@@ -1,0 +1,169 @@
+{
+  "missions" : [
+    {
+      "type" : "task",
+      "mission" : {
+        "id" : "8aa39d72-bf55-4de8-b15f-faa32426896e",
+        "name" : "TestTask",
+        "description" : "",
+        "createdAt" : "2026-12-18T12:46:48.795293900"
+      },
+      "priority" : "normal",
+      "state" : "Planned",
+      "date" : {
+        "start" : "2026-12-18",
+        "end" : "2026-12-25"
+      },
+      "durationMinutes" : 60,
+      "timeSpentMinutes" : 0,
+      "divisible" : false,
+      "minBlockMinutes" : 0,
+      "useReserve" : false
+    }
+  ],
+  "planningPeriod" : {
+    "start" : "2026-12-18",
+    "end" : "2026-12-25"
+  },
+  "unavailableDays" : [
+  ],
+  "warnings" : [
+  ],
+  "plan" : {
+    "days" : [
+      {
+        "date" : "2026-12-23",
+        "isReserved" : false,
+        "intervals" : [
+        ],
+        "reserveIntervals" : [
+          {
+            "start" : "22:30",
+            "end" : "23:30",
+            "kind" : "Daily"
+          }
+        ]
+      },
+      {
+        "date" : "2026-12-20",
+        "isReserved" : false,
+        "intervals" : [
+        ],
+        "reserveIntervals" : [
+          {
+            "start" : "22:30",
+            "end" : "23:30",
+            "kind" : "Daily"
+          }
+        ]
+      },
+      {
+        "date" : "2026-12-19",
+        "isReserved" : false,
+        "intervals" : [
+        ],
+        "reserveIntervals" : [
+          {
+            "start" : "22:30",
+            "end" : "23:30",
+            "kind" : "Daily"
+          }
+        ]
+      },
+      {
+        "date" : "2026-12-22",
+        "isReserved" : false,
+        "intervals" : [
+        ],
+        "reserveIntervals" : [
+          {
+            "start" : "22:30",
+            "end" : "23:30",
+            "kind" : "Daily"
+          }
+        ]
+      },
+      {
+        "date" : "2026-12-18",
+        "isReserved" : false,
+        "intervals" : [
+          {
+            "mission" : {
+              "type" : "task",
+              "mission" : {
+                "id" : "8aa39d72-bf55-4de8-b15f-faa32426896e",
+                "name" : "TestTask",
+                "description" : "",
+                "createdAt" : "2026-12-18T12:46:48.795293900"
+              },
+              "priority" : "normal",
+              "state" : "Planned",
+              "date" : {
+                "start" : "2026-12-18",
+                "end" : "2026-12-25"
+              },
+              "durationMinutes" : 60,
+              "timeSpentMinutes" : 0,
+              "divisible" : false,
+              "minBlockMinutes" : 0,
+              "useReserve" : false
+            },
+            "start" : "07:00",
+            "end" : "08:00",
+            "allowCrossingMidnight" : false
+          }
+        ],
+        "reserveIntervals" : [
+          {
+            "start" : "22:30",
+            "end" : "23:30",
+            "kind" : "Daily"
+          }
+        ]
+      },
+      {
+        "date" : "2026-12-21",
+        "isReserved" : false,
+        "intervals" : [
+        ],
+        "reserveIntervals" : [
+          {
+            "start" : "22:30",
+            "end" : "23:30",
+            "kind" : "Daily"
+          }
+        ]
+      },
+      {
+        "date" : "2026-12-25",
+        "isReserved" : false,
+        "intervals" : [
+        ],
+        "reserveIntervals" : [
+          {
+            "start" : "22:30",
+            "end" : "23:30",
+            "kind" : "Daily"
+          }
+        ]
+      },
+      {
+        "date" : "2026-12-24",
+        "isReserved" : false,
+        "intervals" : [
+        ],
+        "reserveIntervals" : [
+          {
+            "start" : "22:30",
+            "end" : "23:30",
+            "kind" : "Daily"
+          }
+        ]
+      }
+    ],
+    "reserveWarnings" : [
+    ]
+  },
+  "progressHistory" : [
+  ]
+}

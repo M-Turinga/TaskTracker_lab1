@@ -1,0 +1,6 @@
+# Project exclude paths
+/project/project/target/
+/project/target/
+/target/
+/target/out/jvm/scala-3.9.0/tasktracker/classes/
+/target/out/jvm/scala-3.9.0/tasktracker/test-classes/

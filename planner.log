@@ -1,0 +1,100 @@
+2026-12-18T11:02:34.090084700 Configuration loaded and validated
+2026-12-18T11:02:34.101244200 Application started
+2026-12-18T11:02:34.134278700 State loaded automatically
+2026-12-18T11:02:34.142128400 Command: help
+2026-12-18T11:02:34.153938400 Command: exit
+2026-12-18T11:02:34.154942800 Application stopped
+2026-12-18T11:39:45.718981400 Configuration loaded and validated
+2026-12-18T11:39:45.732508100 Application started
+2026-12-18T11:39:45.767929200 State loaded automatically
+2026-12-18T11:40:00.149541600 Command: help
+2026-12-18T11:40:00.184617200 Command: tasks
+2026-12-18T11:40:00.185617200 Command: task -n TestTask -p normal -s 2026-12-18 -e 2026-12-25 --dur 1h
+2026-12-18T11:40:00.275404800 Mission added: TestTask
+2026-12-18T11:40:00.276402700 Command: tasks
+2026-12-18T11:40:00.277406200 Command: plan 2026-12-18 2026-12-25
+2026-12-18T11:40:00.321500800 Plan building completed: 8 days
+2026-12-18T11:40:00.322499800 Command: period
+2026-12-18T11:40:46.312607700 Command: exit
+2026-12-18T11:40:46.315606500 Application stopped
+2026-12-18T11:45:15.006987300 Configuration loaded and validated
+2026-12-18T11:45:15.017328900 Application started
+2026-12-18T11:45:15.049770 State loaded automatically
+2026-12-18T11:45:15.056372400 Command: plan bad 2026-12-20
+2026-12-18T11:45:15.065366800 Command failed: plan bad 2026-12-20; Invalid date: bad
+2026-12-18T11:45:15.065366800 Command: delete MissingMission
+2026-12-18T11:45:15.072366500 Command failed: delete MissingMission; Mission not found: MissingMission
+2026-12-18T11:45:15.072366500 Command: exit
+2026-12-18T11:45:15.072366500 Application stopped
+2026-12-18T11:49:44.727446500 Configuration loaded and validated
+2026-12-18T11:49:44.739128 Application started
+2026-12-18T11:49:44.770740700 State loaded automatically
+2026-12-18T11:49:44.777769400 Command: delete MissingMission
+2026-12-18T11:49:44.791236100 Command failed: delete MissingMission; mission not found: MissingMission
+2026-12-18T11:49:44.791236100 Command: plan bad 2026-12-20
+2026-12-18T11:49:44.794236500 Command failed: plan bad 2026-12-20; Invalid date: bad
+2026-12-18T11:49:44.795236800 Command: exit
+2026-12-18T11:49:44.795236800 Application stopped
+2026-12-18T11:57:08.577206 Configuration loaded and validated
+2026-12-18T11:57:08.588741600 Application started
+2026-12-18T11:57:08.618473700 State loaded automatically
+2026-12-18T11:57:08.625508900 Command: plan bad 2026-12-20
+2026-12-18T11:57:08.634596 Command failed: plan bad 2026-12-20; Invalid date: bad
+2026-12-18T11:57:08.635637700 Command: delete MissingMission
+2026-12-18T11:57:08.641441 Command failed: delete MissingMission; mission not found: MissingMission
+2026-12-18T11:57:08.641441 Command: exit
+2026-12-18T11:57:08.642461700 Application stopped
+2026-12-18T12:07:13.125844900 Configuration loaded and validated
+2026-12-18T12:07:13.136356900 Application started
+2026-12-18T12:07:13.170762400 State loaded automatically
+2026-12-18T12:07:17.104134900 Command: help
+2026-12-18T12:07:17.122194300 Command: tasks
+2026-12-18T12:07:17.123194300 Command: task -n TestTask -p normal -s 2026-12-18 -e 2026-12-25 --dur 1h
+2026-12-18T12:07:17.225377800 Mission added: TestTask
+2026-12-18T12:07:17.225377800 Command: tasks
+2026-12-18T12:07:17.227379300 Command: plan 2026-12-18 2026-12-25
+2026-12-18T12:07:17.271424500 Plan building completed: 8 days
+2026-12-18T12:07:17.271424500 Command: period
+2026-12-18T12:07:27.740319300 Command: exit
+2026-12-18T12:07:27.743316100 Application stopped
+2026-12-18T12:12:56.842290900 Configuration loaded and validated
+2026-12-18T12:12:56.859197500 Application started
+2026-12-18T12:12:56.893211800 State loaded automatically
+2026-12-18T12:12:57.911608200 Command: help
+2026-12-18T12:12:57.949531800 Command: tasks
+2026-12-18T12:12:57.949531800 Command: task -n TestTask -p normal -s 2026-12-18 -e 2026-12-25 --dur 1h
+2026-12-18T12:12:58.035872500 Mission added: TestTask
+2026-12-18T12:12:58.036874700 Command: tasks
+2026-12-18T12:12:58.038876900 Command: plan 2026-12-18 2026-12-25
+2026-12-18T12:12:58.091284600 Plan building completed: 8 days
+2026-12-18T12:12:58.092295200 Command: period
+2026-12-18T12:13:02.235795300 Command: exit
+2026-12-18T12:13:02.237796900 Application stopped
+2026-12-18T12:14:33.499389500 Configuration loaded and validated
+2026-12-18T12:14:33.510909700 Application started
+2026-12-18T12:14:33.545712400 State loaded automatically
+2026-12-18T12:14:35.476727500 Command: help
+2026-12-18T12:14:35.499454100 Command: tasks
+2026-12-18T12:14:35.500454200 Command: task -n TestTask -p normal -s 2026-12-18 -e 2026-12-25 --dur 1h
+2026-12-18T12:14:35.597020400 Mission added: TestTask
+2026-12-18T12:14:35.597020400 Command: tasks
+2026-12-18T12:14:35.599023700 Command: plan 2026-12-18 2026-12-25
+2026-12-18T12:14:35.647659800 Plan building completed: 8 days
+2026-12-18T12:14:35.648661400 Command: period
+2026-12-18T12:14:47.465332100 Command: exit
+2026-12-18T12:14:47.468332700 Application stopped
+2026-12-18T12:46:43.614141800 Configuration loaded and validated
+2026-12-18T12:46:43.627728900 Application started
+2026-12-18T12:46:43.660358300 State loaded automatically
+2026-12-18T12:46:48.695774 Command: help
+2026-12-18T12:46:48.706780300 Command: tasks
+2026-12-18T12:46:48.707779400 Command: task -n TestTask -p normal -s 2026-12-18 -e 2026-12-25 --dur 1h
+2026-12-18T12:46:48.810302700 Mission added: TestTask
+2026-12-18T12:46:48.811303 Command: tasks
+2026-12-18T12:46:48.812304200 Command: plan 2026-12-18 2026-12-25
+2026-12-18T12:46:48.878474100 Plan building completed: 8 days
+2026-12-18T12:46:48.879474 Command: period
+2026-12-18T12:46:57.302467600 Command: save
+2026-12-18T12:46:57.329005100 State saved successfully
+2026-12-18T12:47:02.395160800 Command: exit
+2026-12-18T12:47:02.397178700 Application stopped
